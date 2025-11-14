@@ -11,7 +11,7 @@ console.log(numero)
 numero = 99
 console.log (numero)
 
-const nome = "Matheus"
+//const nome = "Matheus"
 console.log (nome)
 //nome = "matheus" - nao pode atribuir valor
 // para constante depois de declarar
